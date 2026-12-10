@@ -1,7 +1,7 @@
 {
   "name": "messagebird",
-  "version": "4.0.1",
-  "description": "A node.js wrapper for the MessageBird REST API",
+  "version": "4.0.2",
+  "description": "Node.js client for the MessageBird REST API (rest.messagebird.com). Starting a new project on Bird? Use @messagebird/sdk.",
   "main": "lib/messagebird.js",
   "types": "types",
   "engines": {
@@ -31,7 +31,7 @@
   "license": "BSD-2-Clause",
   "homepage": "https://github.com/messagebird/messagebird-nodejs",
   "dependencies": {
-    "jose": "^4.9.2",
+    "jose": "^4.15.5",
     "safe-buffer": "^5.2.1",
     "scmp": "^2.1.0"
   },
