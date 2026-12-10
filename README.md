@@ -1,5 +1,9 @@
-MessageBird REST API for Node.js
-================================
+MessageBird REST API for Node.js (legacy)
+=========================================
+
+> **Starting a new project?** Use [`@messagebird/sdk`](https://www.npmjs.com/package/@messagebird/sdk), Bird's official TypeScript SDK for email, SMS and WhatsApp: `npm install @messagebird/sdk` · [Quickstart](https://bird.com/docs/get-started/quickstarts/typescript/email) · [Docs](https://bird.com/docs/sdks/typescript)
+>
+> **Already using MessageBird?** This package keeps working with the MessageBird REST API (`rest.messagebird.com`) and your existing access keys. Keys don't carry over: Bird API keys (`bk_…`, `bm_…`) work only with `@messagebird/sdk`.
 
 This repository contains the open source Node.js client for MessageBird's REST API.
 Documentation can be found at: [https://developers.messagebird.com](https://developers.messagebird.com)
